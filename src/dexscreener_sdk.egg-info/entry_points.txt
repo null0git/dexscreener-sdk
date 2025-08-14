@@ -1,0 +1,2 @@
+[console_scripts]
+dexscreener-cli = dexscreener.cli:main
