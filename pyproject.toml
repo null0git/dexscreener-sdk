@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dexscreener-sdk"
+name = "Dexscreener-SDK-Et"
 version = "0.2.0"
 description = "Modern, typed Python SDK for the DexScreener API (sync + async, caching, CLI, streaming, exports)"
 readme = "README.md"
