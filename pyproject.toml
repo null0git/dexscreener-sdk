@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "Dexscreener-SDK-Et"
-version = "0.2.0"
+version = "1.0.0"
 description = "Modern, typed Python SDK for the DexScreener API (sync + async, caching, CLI, streaming, exports)"
 readme = "README.md"
 requires-python = ">=3.9"
